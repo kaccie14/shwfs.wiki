@@ -6,7 +6,7 @@ High priority
 Implement "Focused" and "Other" folders
 
 ## Skype for Business
-Publicize your availability and the date
+Publicize your availability and date in your status
 
 ## Workflow Efficiency
 Everyone needs to write a device description and indication for use (IFU)
