@@ -1,5 +1,3 @@
-Welcome to the shwfs wiki!
-
 ## Emails
 General rule for due date
 Low priority
