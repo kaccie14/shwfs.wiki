@@ -1,9 +1,10 @@
 ## Emails
 General rule for due date
-Low priority
-No priority - Standard within 24 for 48 hour response
-High priority
+Email priority
 Implement "Focused" and "Other" folders
+- Low
+- None - Standard within 24 for 48 hour response
+- High
 
 ## Skype for Business
 Publicize your availability and date in your status
