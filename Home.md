@@ -5,6 +5,7 @@ General rule for due date
 Low priority
 No priority - Standard within 24 for 48 hour response
 High priority
+"Focused" and "Other" folders
 
 ## Skype for Business
 Publicize your availability and the date
